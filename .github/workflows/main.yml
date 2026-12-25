@@ -1,10 +1,17 @@
 on: push
 jobs:
-  env:
-    runs-on: ubuntu-latest
+  ubuntu-2604:
+    runs-on: ubuntu-26.04
     steps:
       - name: env
         run: env
       - name: uname
         run: uname -a
   
+  ubuntu-2604-arm:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - name: env
+        run: env
+      - name: uname
+        run: uname -a
