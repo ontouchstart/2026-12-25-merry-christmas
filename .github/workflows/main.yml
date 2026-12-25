@@ -1,0 +1,10 @@
+on: push
+jobs:
+  env:
+    runs-on: ubuntu-latest
+    steps:
+      - name: env
+        run: env
+      - name: uname
+        run: uname -a
+  
